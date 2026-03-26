@@ -1,0 +1,111 @@
+<html>
+<head>
+<title>Student Registration</title>
+
+<style>
+body{
+    font-family: Arial;
+    background: linear-gradient(to right,#dfe9f3,#789bb8);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    background-image: ('https://i.pinimg.com/originals/25/ba/96/25ba96a3c2f2ef9636be0507876802ad.png');
+}
+
+.form-box{
+    background:white;
+    padding:30px;
+    width:550px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgb(141, 141, 141);
+}
+
+h2{
+    text-align:center;
+}
+
+input,select,textarea{
+    width:100%;
+    padding:8px;
+    margin:8px 0;
+    border:none;
+    border-bottom:1px solid gray;
+    outline:none;
+}
+
+.gender{
+    margin:10px 0;
+}
+
+button{
+    width:45%;
+    padding:10px;
+    margin:10px 5px;
+    border:none;
+    border-radius:20px;
+    background:rgb(29, 27, 27);
+    color:rgb(247, 161, 161);
+    cursor:pointer;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="form-box">
+
+<h2>STUDENT REGISTRATION</h2>
+
+<form>
+
+<input type="text" placeholder="ENTER YOUR FULL NAME">
+
+<input type="tel" placeholder="ENTER YOUR MOBILE NUMBER">
+
+<input type="email" placeholder="ENTER YOUR  MAIL">
+
+<input type="DATE">
+
+<div class="GENDER">
+Gender
+<input type="radio" name="g"> MALE
+<input type="radio" name="g"> FEMALE
+</div>
+
+<select>
+<option>SELECT BLOOD GROUP</option>
+<option>A+</option>
+<option>B+</option>
+<option>O+</option>
+<option>AB+</option>
+</select>
+
+<select>
+<option>SELECT DEPARTMENT</option>
+<option>COMPUTER</option>
+<option>MECHANICAL</option>
+<option>CIVIL</option>
+<option>ELECTRICAL</option>
+</select>
+
+COURSE
+<input type="checkbox"> C
+<input type="checkbox"> C++
+<input type="checkbox"> Java
+<input type="checkbox"> HTML
+
+<textarea placeholder="ADDRESS"></textarea>
+
+<center>
+<button type="reset">REASET</button>
+<button type="submit">REGISTER</button>
+</center>
+
+</form>
+
+</div>
+
+</body>
+</html>
